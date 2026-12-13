@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+matplotlib
+scikit-learn
+pandas
+seaborn
+jupyterlab
